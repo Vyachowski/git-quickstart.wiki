@@ -1,6 +1,4 @@
-# Features
-
-## 0.2
+# 0.2
 
 - [x] Style: Align bottom logo and add new styles for the footer
 - [x] Style: Add new article layout for mobile version
@@ -11,7 +9,7 @@
 
 ___
 
-## 0.3
+# 0.3
 
 - [x] Content: Add structurized header list and content
 - [x] Content: Add new article content
@@ -20,7 +18,7 @@ ___
 
 ___
 
-## 0.4
+# 0.4
 
 - [ ] Add terms tab
 - [ ] Add Setup and Init tab
@@ -29,15 +27,14 @@ ___
 
 ___
 
-## 0.5
+# 0.5
 
 - [ ] Feature: Add russian language support
 - [ ] Feature: Add language toggler
 - [ ] Bug Fix: menu toggle in safari not smooth
 ___
 
-## 0.6
+# 0.6
 
 - [ ] Feature: Add dark and light theme toggle
 - [ ] Feature: Add auto theme with an auto switch
-___
