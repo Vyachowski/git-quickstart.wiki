@@ -16,7 +16,7 @@ ___
 - [x] Content: Add structurized header list and content
 - [x] Content: Add new article content
 - [x] Refactoring: Add new structure with mixins to guide
-- [ ] Add basic tab to cheatsheet
+- [x] Add basic tab to cheatsheet
 
 ___
 
